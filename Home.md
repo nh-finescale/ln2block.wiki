@@ -5,7 +5,7 @@ Ln2block is the combination of hardware and software to send block messages in a
 ### Stellwerke mit Loconet2Block 
 Stellwerke/Switch panels already using ln2block are shown here:
 
-[LN2Block](https://github.com/nh-finescale/ln2block/wiki/Stellwerke-mit-Loconet2Block)
+[Stellwerke with LN2Block](https://github.com/nh-finescale/ln2block/wiki/Stellwerke-mit-Loconet2Block)
 
 ### Some Pictures
 
