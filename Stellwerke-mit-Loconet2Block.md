@@ -9,14 +9,14 @@ Stellwerke already using Loconet2Block
 
 ### Hoffnungstal
 * Stellwerktyp: RST Hebel, Selbstbau
-* Blockart: 4 x  Felderblock
+* Blockart: 3 x  Felderblock
 * LN2Block: V3
 
 ![Hoffnungstal](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/Hoffnungstal.jpg)
 
 ### Herzebrock
 * Stellwerktyp: Dr-S2, smf-modelle
-* Blockart: 3 x Relaisblock Blockfeld
+* Blockart: 2 x Relaisblock Blockfeld
 * LN2Block: V3
 
 ### Falkenberg
