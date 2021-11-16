@@ -5,14 +5,14 @@ Stellwerke already using Loconet2Block
 * Blockart: 4 x Tf71
 * LN2Block: V3+V5
 
-![Kranenburg](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/Kranenburg.jpeg)
+![Kranenburg](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/Kranenburg.jpg)
 
 ### Hoffnungstal
 * Stellwerktyp: RST Hebel, Selbstbau
 * Blockart: 4 x  Felderblock
 * LN2Block: V3
 
-![Hoffnungstal](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/Hoffnungstal.jpeg)
+![Hoffnungstal](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/Hoffnungstal.jpg)
 
 ### Herzebrock
 * Stellwerktyp: Dr-S2, smf-modelle
