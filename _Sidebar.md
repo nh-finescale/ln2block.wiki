@@ -1,5 +1,6 @@
 * hardware
 * software
-* manuals
+* [Manuals](https://github.com/nh-finescale/ln2block/wiki/Manuals)
 * how-to's
-* ![stellwerke](https://github.com/nh-finescale/ln2block/wiki/Stellwerke-mit-Loconet2Block)
+* [Configuration](https://github.com/nh-finescale/ln2block/wiki/Configuration)
+* [Stellwerke](https://github.com/nh-finescale/ln2block/wiki/Stellwerke-mit-Loconet2Block)
