@@ -1,3 +1,4 @@
+* [wiki home](https://github.com/nh-finescale/ln2block/wiki)
 * hardware
 * software
 * [Manuals](https://github.com/nh-finescale/ln2block/wiki/Manuals)
