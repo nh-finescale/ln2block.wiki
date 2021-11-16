@@ -14,10 +14,11 @@ This sheet also contains a HEX explanation to translate HEX values shown on the 
 |   0   | Key Interface       | DIN plug activated for key | 0 = off |
 |   1   | Key box direct      |Key is controlled by LN2Block self instead of station| 0 = off|
 |   2   | CONTACT_INTERN      | LN2Block internal pins "contact" are used for track detection | 0 = off|
-|   3   | PRUEFSCHLEIFE OK    | do not check signal state at boot | 1 = on|
-|   4   | GARAEMUT_NACH_5_SEC  | delay before track detection is returend to free | 0 = 10 sec|
-|   5   | DISPLAY_FLIP     | flips OLED display 180 degrees if needed | 0 = off|
-|   6   | FELDERBLOCK      | disables automatic VORBLOCK | 0 = off|
-|   7   | RICHTUNGSBETRIEB      | Track is only used in 1 direction| 0 = off|
-|  8-15   | FREE     | as yet unused | 0 = off|
+|   3   | ANRUECKMELDER_FROM_LN2BLOCK| The board controls the sound for BLOCK| 1 = on|
+|   4   | PRUEFSCHLEIFE OK    | do not check signal state at boot | 0 = off|
+|   5   | GARAEMUT_NACH_5_SEC  | delay before track detection is returend to free | 0 = 10 sec|
+|   6   | DISPLAY_FLIP     | flips OLED display 180 degrees if needed | 0 = off|
+|   7   | FELDERBLOCK      | disables automatic VORBLOCK | 0 = off|
+|   8   | RICHTUNGSBETRIEB      | Track is only used in 1 direction| 0 = off|
+|  9-15   | FREE     | as yet unused | 0 = off|
 
