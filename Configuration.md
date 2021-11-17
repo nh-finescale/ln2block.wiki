@@ -1,13 +1,64 @@
 The LN2Block board is configured through LNCV protocol supported by Uhlenbrock and JMRI software.
 
-The values in scope are described at [fremo-block](http://fremo-block.sourceforge.net/Loconet2Block/config.html).
+The values in scope are described at [fremo-block](http://fremo-block.sourceforge.net/Loconet2Block/config.html) as SV messages, not LNCV. For practical purposes this is implemented as LNCV as programming a SMF switch board also requires LNCV programming.
+
 A spreadsheet to calculate the appropriate values for each LNCV is found at https://github.com/nh-finescale/ln2block/tree/main/documentation
 
 This sheet also contains a HEX explanation to translate HEX values shown on the OLED display back into which LNCV are on and off.
 
 ## LNCV configuration values
 
-### LNCV2 settings
+The LNCV consist of three groups:
+* 0 to 9: configuration
+* 10 - 19: addresses of messages sent **to** ln2block
+* 20 - 37: addresses of messages sent **from** ln2block
+
+A value of 0 for a LNCV means this message is not used and not sent onto Loconet
+
+Some names of messages refer to German type of signalling, for an explanation see the links section
+
+|  LNCV  |  Name of LNCV  |  Information, meaning when active  |  default  |
+|  -----  |  -----  |  -----  |  -----  |
+|  0  |  LNCV_ADR_MODULE_ADRESS  |  address of this board, used for programming  |  0  |
+|  1  |  LNCV_ADR_ARTIKEL_NUMMER  |  type of article to use in LNCV programming  |  1510  |
+|  2  |  LNCV_ADR_CONFIGURATION  |  see below  |  8  |
+|  3  |  LNCV_ADR_CONFIG_RECEIVE  |  bit wise configuration of LNCV 10-19 0=switch, 1=sensor  |  12  |
+|  4  |  LNCV_ADR_CONFIG_SEND_LOW  |  bit wise configuration of LNCV 20-35 0=switch, 1=sensor  |  0  |
+|  5  |  LNCV_ADR_CONFIG_SEND_HIGH  |   bit wise configuration of LNCV 36-37 0=switch, 1=sensor |  0  |
+|  6  |  LNCV_ADR_INVERT_RECEIVE  |  bit wise configuration of LNCV 10-19 0=normal, 1=inverted  |  0  |
+|  7  |  LNCV_ADR_INVERT_SEND_LOW  |  bit wise configuration of LNCV 20-35 0=normal, 1=inverted  |  0  |
+|  8  |  LNCV_ADR_INVERT_SEND_HIGH  |  bit wise configuration of LNCV 36-37 0=normal, 1=inverted  |  0  |
+|  9  |  LNCV_ADR_SEND_DELAY	  |  ms between loconet messages sent from ln2block  |  10  |"
+|  10  |  LNCV_ADR_EINFAHR_SIGNAL  |  entry signal LN address  |  0  |
+|  11  |  LNCV_ADR_AUSFAHR_SIGNAL  |  exit signal LN address  |  0  |
+|  12  |  LNCV_ADR_EINFAHR_KONTAKT  |  detection on entry  |  0  |
+|  13  |  LNCV_ADR_AUSFAHR_KONTAKT  |  detection on exit  |  0  |
+|  14  |  LNCV_ADR_BEDIENUNG_RUECKBLOCK  |  key RUECKBLOCK pressed  |  0  |
+|  15  |  LNCV_ADR_BEDIENUNG_HILFSVORBLOCK  |  key (HILFS)VORBLOCK pressed  |  0  |
+|  16  |  LNCV_ADR_BEDIENUNG_ERLAUBNISABGABE  |  key ERLAUBNISABGABE pressed  |  0  |
+|  17  |  LNCV_ADR_BEDIENUNG_ANSCHALTER_EIN  |  enable detection when signal is defective  |  0  |
+|  18  |  LNCV_ADR_BEDIENUNG_ANSCHALTER_AUS  |  disable detection when signal is defective  |  0  |
+|  19  |  LNCV_ADR_KEY_RELEASED  |  key interface (ln2block v4 and up) message from switch board  |  0  |
+|  20  |  LNCV_ADR_FAHRT_MOEGLICH  |  unlock for signals  |  0  |
+|  21  |  LNCV_ADR_NICHT_ZWANGSHALT  |  no mandatory stop for signals   |  0  |
+|  22  |  LNCV_ADR_ERLAUBNISWECHSELSPERRE  |  lock to prevent ERLAUBNISABGABE to be pressed  |  0  |
+|  23  |  LNCV_ADR_PRUEFSCHLEIFE  |  connection with the ln2block is present  |  0  |
+|  24  |  LNCV_ADR_SCHLUESSELENTNAHME_MOEGLICH  |  key released  |  0  |
+|  25  |  LNCV_ADR_AUSFAHRSPERRMELDER_TF71  |  Lamp AUSFAHRSPERRMELDER on  |  0  |
+|  26  |  LNCV_ADR_BLOCKMELDER_TF71  |  Lamp BLOCKMELDER on  |  0  |
+|  27  |  LNCV_ADR_WIEDERHOLSPERRMELDER_RELAISBLOCK  |  Lamp WIEDERHOLSPERRMELDER on  |  0  |
+|  28  |  LNCV_ADR_VORBLOCKMELDER_RELAISBLOCK  |  Lamp VORBLOCKMELDER on  |  0  |
+|  29  |  LNCV_ADR_RUECKBLOCKMELDER_RELAISBLOCK  |  Lamp RUECKBLOCKMELDER on  |  0  |
+|  30  |  LNCV_ADR_MELDER_ANSCHALTER  |  Lamp ANSCHALTER on  |  0  |
+|  31  |  LNCV_ADR_MELDER_ERSTE_ACHSE  |  Lamp ERSTE_ACHSE on  |  0  |
+|  32  |  LNCV_ADR_MELDER_GERAEUMT  |  Lamp GERAEUMT on  |  0  |
+|  33  |  LNCV_ADR_MELDER_GERAEUMT_BLINKEN  |  Lamp GERAEUMT blinking  |  0  |
+|  34  |  LNCV_ADR_UEBERTRAGUNGSSTOERUNG  |  No connection with other side of block |  0  |
+|  35  |  LNCV_ADR_MELDER_ERLAUBNIS_ERHALTEN  |  Lamp ERLAUBNIS_ERHALTEN blinking  |  0  |
+|  36  |  LNCV_ADR_MELDER_ERLAUBNIS_ABGEGEBEN  |  Lamp ERLAUBNIS_ABGEGEBEN blinking  |  0  |
+|  37  |  LNCV_ADR_HUPE  |  Trigger to ring a (Block) sound to alert  |  0  |
+
+### LNCV 2 settings
 
 |  Bit  |   name              |explanation       |    default   |
 |-------|---------------------|------------------|--------------|
