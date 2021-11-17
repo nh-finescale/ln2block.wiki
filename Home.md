@@ -2,7 +2,7 @@ Welcome to the ln2block wiki!
 
 ### Stellwerke mit Loconet2Block 
 
-![LN2Block](https://github.com/nh-finescale/ln2block/wiki/Stellwerke-mit-Loconet2Block)
+[LN2Block](https://github.com/nh-finescale/ln2block/wiki/Stellwerke-mit-Loconet2Block)
 
 ### Some Pictures
 
