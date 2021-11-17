@@ -31,7 +31,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  9  |  LNCV_ADR_SEND_DELAY	  |  ms between loconet messages sent from ln2block  |  10  |"
 |  10  |  LNCV_ADR_EINFAHR_SIGNAL  |  entry signal LN address  |  0  |
 |  11  |  LNCV_ADR_AUSFAHR_SIGNAL  |  exit signal LN address  |  0  |
-|  12  |  LNCV_ADR_EINFAHR_KONTAKT  |  detection on entry  |  0  |
+|  12  |  LNCV_ADR_EINFAHR_KONTAKT  |  detection on entry (and on exit by single track)  |  0  |
 |  13  |  LNCV_ADR_AUSFAHR_KONTAKT  |  detection on exit  |  0  |
 |  14  |  LNCV_ADR_BEDIENUNG_RUECKBLOCK  |  key RUECKBLOCK pressed  |  0  |
 |  15  |  LNCV_ADR_BEDIENUNG_HILFSVORBLOCK  |  key (HILFS)VORBLOCK pressed  |  0  |
