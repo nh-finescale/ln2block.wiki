@@ -65,7 +65,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |   0   | Key Interface       | DIN plug activated for key | 0 = off |
 |   1   | Key box direct      |Key is controlled by LN2Block self instead of station| 0 = off|
 |   2   | CONTACT_INTERN      | LN2Block internal pins "contact" are used for track detection | 0 = off|
-|   3   | ANRUECKMELDER_FROM_LN2BLOCK| The board controls the sound for BLOCK| 1 = on|
+|   3   | ANRUECKMELDER_FROM_LN2BLOCK| The board controls the sound for BLOCK. If set, 3 messages on LNCV 37 will be sent. If not set, there will only be 1 message sent| 1 = on|
 |   4   | PRUEFSCHLEIFE OK    | do not check signal state at boot | 0 = off|
 |   5   | GARAEUMT_NACH_5_SEC  | delay before track detection is returend to free | 0 = 10 sec|
 |   6   | DISPLAY_FLIP     | flips OLED display 180 degrees if needed | 0 = off|
