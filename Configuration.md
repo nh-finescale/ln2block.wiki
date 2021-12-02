@@ -32,6 +32,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  10  |  LNCV_TIMER_ENTRY_TIME  |  time between entry detection being free and state "geräumt" in ms, minimum = 500 |  0 |
 |  11  |  free  |   |  0  |
 |  12  |  LNCV_TIMER_CONTACT_TIME  |  time between occupied and free messages triggered by hardware input on board in ms  |  0  |
+| 13-19 | free | free | 0|
 |  20  |  LNCV_ADR_EINFAHR_SIGNAL  |  entry signal LN address  |  0  |
 |  21  |  LNCV_ADR_AUSFAHR_SIGNAL  |  exit signal LN address  |  0  |
 |  22  |  LNCV_ADR_EINFAHR_KONTAKT  |  detection on entry (and on exit if single track)  |  0  |
