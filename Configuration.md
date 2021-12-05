@@ -29,9 +29,9 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  7  |  LNCV_ADR_INVERT_SEND_LOW  |  bit wise configuration of LNCV 20-35 0=normal, 1=inverted  |  0  |
 |  8  |  LNCV_ADR_INVERT_SEND_HIGH  |  bit wise configuration of LNCV 36-37 0=normal, 1=inverted  |  0  |
 |  9  |  LNCV_ADR_SEND_DELAY	  |  ms between loconet messages sent from ln2block  |  10  |
-|  10  |  LNCV_TIMER_ENTRY_TIME  |  time between entry detection being free and state "geräumt" in ms, minimum = 500 |  0 |
-|  11  |  free  |   |  0  |
-|  12  |  LNCV_TIMER_CONTACT_TIME  |  time between occupied and free messages triggered by hardware input on board in ms  |  0  |
+|  10  |  LNCV_ADR_TIMER_ENTRY_TIME  |  time between entry detection being free and state "geräumt" in ms, minimum = 500 |  0 |
+|  11  |  LNCV_ADR_TIMER_EXIT_TIME |  same as 10 but for exit |  0  |
+|  12  |  LNCV_ADR TIMER_CONTACT_TIME  |  time between occupied and free messages triggered by hardware input on board in ms  |  0  |
 | 13-19 | free | free | 0|
 |  20  |  LNCV_ADR_EINFAHR_SIGNAL  |  entry signal LN address  |  0  |
 |  21  |  LNCV_ADR_AUSFAHR_SIGNAL  |  exit signal LN address  |  0  |
