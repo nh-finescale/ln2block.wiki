@@ -67,13 +67,16 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  Bit  |   name              |explanation       |    default   |
 |-------|---------------------|------------------|--------------|
 |   0   | Key Interface       | DIN plug activated for key | 0 = off |
-|   1   | Key box direct      |Key is controlled by LN2Block self instead of station| 0 = off|
-|   2   | CONTACT_INTERN      | LN2Block internal pins "contact" are used for track detection | 0 = off|
-|   3   | ANRUECKMELDER_FROM_LN2BLOCK| The board controls the sound for BLOCK. If set, 3 messages on LNCV 37 will be sent. If not set, only 1 message will be sent| 1 = on|
-|   4   | PRUEFSCHLEIFE OK    | do not check signal state at boot | 0 = off|
-|   5   | GARAEUMT_NACH_5_SEC  | delay before track detection is returend to free | 0 = 10 sec|
-|   6   | DISPLAY_FLIP     | flips OLED display 180 degrees if needed | 0 = off|
-|   7   | FELDERBLOCK      | disables automatic VORBLOCK | 0 = off|
-|   8   | RICHTUNGSBETRIEB      | Track is only used in 1 direction| 0 = off|
-|  9-15   | FREE     | as yet unused | 0 = off|
+|   1   | Key box direct      | Key is controlled by LN2Block self instead of station | 0 = off |
+|   2   | RICHTUNGSBLOCK      | Directional block either out or inbound | 0 = off |
+|   3   | FREE | free config bit | 0 |
+|   4   | FELDERBLOCK | Blocktype = Felderblock | 0 = off |
+|   5   | PRUEFSCHLEIFE OK    | do not check signal state at boot | 0 = off|
+|   6   | ANRUECKMELDER_FROM_LN2BLOCK| The board controls the sound for BLOCK. If set, 3 messages on LNCV 37 will be sent. If not set, only 1 message will be sent| 1 = on|
+|   7   | CONTACT_INTERN      | LN2Block internal pins "contact" are used for track detection | 0 = off|
+|   8   | DISPLAY_FLIP     | flips OLED display 180 degrees if needed | 0 = off|
+|   9   | TIMER_ENTRY_RETRIGGER | Entry detection circuit retriggers clearing delay | 0 = off |
+|   10  | TIMER_EXIT_ACTIVE	| Set timer to clear exit track | 0 = off |
+|   11   | TIMER_EXIT_RETRIGGER	| Exit detection circuit retriggers clearing delay | 0 = off |
+|  12-15   | FREE     | as yet unused | 0 = off|
 
