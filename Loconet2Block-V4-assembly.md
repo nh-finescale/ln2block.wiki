@@ -75,11 +75,4 @@ The LEDs have to be oriented correctly. The two pins have different length. The 
 
 To be continued...
 
-##  What do the LEDs mean?
-
-| colour| explanation|
-|----|----|
-|Yellow/Gelb | Programming mode when blinking |
-| red/rot | no block connected |
-| green/grün | block occupied |
-| blue/blau | LN2Block on|FF)
+FF)
