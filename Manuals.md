@@ -1,6 +1,6 @@
 ## Assembly
 
-Loconet2Block hardware v4 [assembly instructions](https://github.com/nh-finescale/ln2block/wiki/Loconet2Block-V4-assembly)
+Loconet2Block hardware v5 [assembly instructions](https://github.com/nh-finescale/ln2block/wiki/Loconet2Block-V5-assembly)
 
 ##  What do the LEDs mean?
 
