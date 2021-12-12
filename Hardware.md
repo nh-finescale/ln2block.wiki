@@ -8,7 +8,7 @@ ln2block started as a way to send block messages to and from a SMF switch board 
 |  V5 |  ![V5](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v5-400px.jpg)  | current |  [v5](https://github.com/nh-finescale/ln2block/tree/main/hw/ln2block/v5)  | | X |  |  X | X | X | X |
 |  V4 |  ![V4](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v4-400px.jpg)  | last SMD |  [v4](https://sourceforge.net/p/fremo-block/svn/HEAD/tree/Hardware/LN2Block/)  | X |  | X |   | X | X | X |
 |  V3 |  ![V3](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v3-400px.jpg)  | no DIN |  [v3](https://sourceforge.net/p/fremo-block/svn/HEAD/tree/Hardware/LN2Block/)  | X |  | X |   | X | X |  |
-|  V1-2 |  ![V2](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v2-400px.jpg)  | no DIN |  [v2](https://sourceforge.net/p/fremo-block/svn/HEAD/tree/Hardware/LN2Block/)  | X |  | X |   |  | X |  |
+|  V1-2 |  ![V2](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v2-400px.png)  | no DIN |  [v2](https://sourceforge.net/p/fremo-block/svn/HEAD/tree/Hardware/LN2Block/)  | X |  | X |   |  | X |  |
 
 ## Current versions
 
