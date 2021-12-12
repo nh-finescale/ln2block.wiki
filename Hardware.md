@@ -1,5 +1,15 @@
 ln2block started as a way to send block messages to and from a SMF switch board between block enabled station. From those versions (1 and 2) it has evolved into a board that contains the entire [fremo-block](http://fremo-block.sourceforge.net/) logic stack and support a number of different switch panels
 
+## Overview
+
+|  Board  |  Image  | Main feature  |  link to board  |  ATMega8  |  Arduino Nano  |  SMD  |  THT  |  OLED  |  I2C  |  DIN  |
+|  -----  |  -----  |  -----  |  -----  |  -----  |  -----  |  -----  |  -----  |  -----  |  -----  |  -----  |
+|  V6 |  ![https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v6-400px.jpg](V6)  | newest version  |  not yet  | | X |  |  X | X | X | X |
+|  V5 |  ![https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v5-400px.jpg](V5)  | current |  [v5](https://github.com/nh-finescale/ln2block/tree/main/hw/ln2block/v5)  | | X |  |  X | X | X | X |
+|  V4 |  ![https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v4-400px.jpg](V4)  | last SMD |  [v4](https://sourceforge.net/p/fremo-block/svn/HEAD/tree/Hardware/LN2Block/)  | X |  | X |   | X | X | X |
+|  V3 |  ![https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v3-400px.jpg](V3)  | no DIN |  [v3](https://sourceforge.net/p/fremo-block/svn/HEAD/tree/Hardware/LN2Block/)  | X |  | X |   | X | X |  |
+|  V1-2 |  ![https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v2-400px.jpg](V2)  | no DIN |  [v2](https://sourceforge.net/p/fremo-block/svn/HEAD/tree/Hardware/LN2Block/)  | X |  | X |   |  | X |  |
+
 ## Current versions
 
 ### V5
