@@ -62,7 +62,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  46  |  LNCV_ADR_MELDER_ERLAUBNIS_ABGEGEBEN  |  Lamp ERLAUBNIS_ABGEGEBEN blinking  |  0  |
 |  47  |  LNCV_ADR_HUPE  |  Trigger to ring a (Block) sound to alert  |  0  |
 
-### LNCV 2 settings
+### LNCV #2 settings
 
 |  Bit  |   name              |explanation       |    default   |
 |-------|---------------------|------------------|--------------|
