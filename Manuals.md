@@ -2,7 +2,11 @@
 
 Loconet2Block hardware v5 [assembly instructions](https://github.com/nh-finescale/ln2block/wiki/Loconet2Block-V5-assembly)
 
-##  What do the LEDs mean?
+###  How to shut block off?
+
+A short press on the button will toggle between ON and OFF. This is also shown on the display.
+
+###  What do the LEDs mean?
 
 | colour| explanation|
 |----|----|
