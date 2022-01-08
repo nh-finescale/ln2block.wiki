@@ -16,7 +16,7 @@ ln2block started as a way to send block messages to and from a SMF switch board 
 ## Current versions
 
 ### V5
-Since V5 the board has been redesigned so that is built mostly with THT parts, so that mony more can build the boards. Also, the processor has been changed from a ATMEGA chip to an Arduino Nano, thereby simplifying programming the processor.
+Since V5 the board has been redesigned so that is built mostly with THT parts, so that most can build the boards. Also, the processor has been changed from a ATMEGA chip to an Arduino Nano, thereby simplifying programming the processor.
 The V5 contains a number of additional features from the basic hardware from v1-v4:
 
 * Arduino Nano on 16MHz instead of 8MHz
