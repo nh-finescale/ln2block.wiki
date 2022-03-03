@@ -27,11 +27,18 @@ The V5 contains a number of additional features from the basic hardware from v1-
 
 ![LN2Block version 5](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/ln2bv5-conn.png)
 
+[Reichelt parts list](https://www.reichelt.de/my/1871884)
+
+
 ### V6
 For V6 the board has been redesigned (again) to be able to fit in the Strapubox SP2000 housing again like all versions before V5. This has meant moving the DIN plug to the side of the board. Functionality has remained the same compared to V5. Software written for V5 requires no changes.
+
+[Reichelt parts list](https://www.reichelt.de/my/1871884)
 
 ## Older Versions
 
 Boards v1 and v2 were designed to send plain block messages. For an image see [here](http://fremo-block.sourceforge.net/Loconet2Block/aufgeschraubt.png).
 
 V3-v4 were designed so that a full fremo-block logic stack could be run on the board. V4 also included the key interface and I2C. V4 is fully functional with the current software, but superseded by V5/6
+
+[V4 Reichelt parts list](https://www.reichelt.de/my/1321891)
