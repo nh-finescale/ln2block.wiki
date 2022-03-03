@@ -3,7 +3,7 @@ ln2block started as a way to send block messages to and from a SMF switch board 
 ## Overview
 
 |  Board  |  Image  | Main feature | link to board | AT Mega8 | Arduino Nano |ISP*|USB*|SMD|THT|I2C|DIN|
-|  -----  |  ----   |  ----  |  --   |  --  |  --  |         --  |  --  |  --  |  --  |  --  |
+|  -----  |  ----   |  ----  |  --   |  --  |  --  |  --  |  --  |  --  |  --  |  --  | --  |
 
 
 * ISP: Programming with Arduino and ISP programmer
