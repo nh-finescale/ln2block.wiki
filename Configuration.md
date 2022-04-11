@@ -32,7 +32,11 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  10  |  LNCV_ADR_TIMER_ENTRY_TIME  |  time between entry detection being free and state "geräumt" in ms, minimum = 500 |  0 |
 |  11  |  LNCV_ADR_TIMER_EXIT_TIME |  same as 10 but for exit |  0  |
 |  12  |  LNCV_ADR TIMER_CONTACT_TIME  |  time between occupied and free messages triggered by hardware input on board in ms  |  0  |
-| 13-19 | free | free | 0|
+| 13-15 | free | free | 0|
+|  16  |  LNCV_ADR_TRAIN_NO_ENABLE |  anable train number handling over block |  0  |
+|  17  |  LNCV_ADR_TRAIN_NO_OFFER |  where to get train # to send |  0  |
+|  18  |  LNCV_ADR_TRAIN_NO_ANNUNCIATOR |  where to put train # received |  0  |
+|  19  |  LNCV_ADR_TRAIN_NO_TRACK |  number of track in train number msg |  0  |
 |  20  |  LNCV_ADR_EINFAHR_SIGNAL  |  entry signal LN address  |  0  |
 |  21  |  LNCV_ADR_AUSFAHR_SIGNAL  |  exit signal LN address  |  0  |
 |  22  |  LNCV_ADR_EINFAHR_KONTAKT  |  detection on entry (and on exit if single track)  |  0  |
@@ -61,6 +65,9 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  45  |  LNCV_ADR_MELDER_ERLAUBNIS_ERHALTEN  |  Lamp ERLAUBNIS_ERHALTEN blinking  |  0  |
 |  46  |  LNCV_ADR_MELDER_ERLAUBNIS_ABGEGEBEN  |  Lamp ERLAUBNIS_ABGEGEBEN blinking  |  0  |
 |  47  |  LNCV_ADR_HUPE  |  Trigger to ring a (Block) sound to alert  |  0  |
+|  48  |  free  |   |  0  |
+|  40  |  free  |   |  0  |
+|  50  |  block OFF  |  Internal storage to memorize if block is on or off  |  0  |
 
 ### LNCV #2 settings
 
@@ -78,5 +85,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |   9   | TIMER_ENTRY_RETRIGGER | Entry detection circuit retriggers clearing delay | 0 = off |
 |   10  | TIMER_EXIT_ACTIVE	| Set timer to clear exit track | 0 = off |
 |   11   | TIMER_EXIT_RETRIGGER	| Exit detection circuit retriggers clearing delay | 0 = off |
-|  12-15   | FREE     | as yet unused | 0 = off|
+|   12   | SPLIT_PERMIT_INDICATOR_MSG | split Erlaubnis abgegeben and Erlaubnis erhalten messages | 0 = off|
+|   13   | TRAIN_NUMBERS | enable train numbering over block | 0 = off |
+|  14-15   | FREE     | as yet unused | 0 = off|
 
