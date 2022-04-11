@@ -3,6 +3,7 @@
 * [Felderblock](https://github.com/nh-finescale/ln2block/wiki/Felderblock)
 * software
 * [Manuals](https://github.com/nh-finescale/ln2block/wiki/Manuals)
+* [Train Numbers](https://github.com/nh-finescale/ln2block/wiki/Train-Numbers)
 * how-to's
 * [Configuration](https://github.com/nh-finescale/ln2block/wiki/Configuration)
 * [Stellwerke](https://github.com/nh-finescale/ln2block/wiki/Stellwerke-mit-Loconet2Block)
