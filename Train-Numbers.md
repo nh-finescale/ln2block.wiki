@@ -37,6 +37,9 @@ So for the train numbers the payload of the broadcast message is just the train 
 There is a 'general enable' bit (TRAIN_NUMBERS) to enable the sending of train numbers over the block line.<br>
 (see: Configuration / LNCV #2 settings)<br>
 For each display type there is one LNCV to hold the address of the display.<br>
+* LNCV 16: LNCV_ADR_TRAIN_NO_ENABLE for Track
+* LNCV 17: LNCV_ADR_TRAIN_NO_OFFER for an Offer (Hand over)
+* LNCV 18: LNCV_ADR_TRAIN_NO_ANNUNCIATOR for an Announcement
 (see: Configuration / LNCV configuration values)<br>
 There is a LNCV to hold the address for the switch message to enable/disable the sending of train numbers during runtime.
 
