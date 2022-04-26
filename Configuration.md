@@ -33,7 +33,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  11  |  LNCV_ADR_TIMER_EXIT_TIME |  same as 10 but for exit |  0  |
 |  12  |  LNCV_ADR TIMER_CONTACT_TIME  |  time between occupied and free messages triggered by hardware input on board in ms  |  0  |
 | 13-15 | free | free | 0|
-|  16  |  LNCV_ADR_TRAIN_NO_ENABLE |  anable train number handling over block |  0  |
+|  16  |  LNCV_ADR_TRAIN_NO_ENABLE |  enable train number handling over block |  0  |
 |  17  |  LNCV_ADR_TRAIN_NO_OFFER |  address of the train number display where a train will be offered |  0  |
 |  18  |  LNCV_ADR_TRAIN_NO_ANNUNCIATOR |  address of the train number display where a train will be announced |  0  |
 |  19  |  LNCV_ADR_TRAIN_NO_TRACK |  address of the train number display which shows the train actual on the track between two stations |  0  |
