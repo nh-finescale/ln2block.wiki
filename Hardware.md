@@ -33,6 +33,8 @@ The V5 contains a number of additional features from the basic hardware from v1-
 ### V6
 For V6 the board has been redesigned (again) to be able to fit in the Strapubox SP2000 housing again like all versions before V5. This has meant moving the DIN plug to the side of the board. Functionality has remained the same compared to V5, some small hw changes. Software written for V5 requires no changes.
 
+![V6 hardware](https://github.com/nh-finescale/ln2block/blob/main/documentation/img/ln2bv6s.jpg)
+
 [Reichelt parts list](https://www.reichelt.de/my/1992238)
 
 ## Older Versions
