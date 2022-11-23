@@ -22,12 +22,12 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  0  |  LNCV_ADR_MODULE_ADRESS  |  address of this board, used for programming  |  0  |
 |  1  |  LNCV_ADR_ARTIKEL_NUMMER  |  type of article to use in LNCV programming  |  1510  |
 |  2  |  LNCV_ADR_CONFIGURATION  |  see below  |  8  |
-|  3  |  LNCV_ADR_CONFIG_RECEIVE  |  bit wise configuration of LNCV 10-19 0=switch, 1=sensor  |  12  |
-|  4  |  LNCV_ADR_CONFIG_SEND_LOW  |  bit wise configuration of LNCV 20-35 0=switch, 1=sensor  |  0  |
-|  5  |  LNCV_ADR_CONFIG_SEND_HIGH  |   bit wise configuration of LNCV 36-37 0=switch, 1=sensor |  0  |
-|  6  |  LNCV_ADR_INVERT_RECEIVE  |  bit wise configuration of LNCV 10-19 0=normal, 1=inverted  |  0  |
-|  7  |  LNCV_ADR_INVERT_SEND_LOW  |  bit wise configuration of LNCV 20-35 0=normal, 1=inverted  |  0  |
-|  8  |  LNCV_ADR_INVERT_SEND_HIGH  |  bit wise configuration of LNCV 36-37 0=normal, 1=inverted  |  0  |
+|  3  |  LNCV_ADR_CONFIG_RECEIVE  |  bit wise configuration of LNCV 20-29 0=switch, 1=sensor  |  12  |
+|  4  |  LNCV_ADR_CONFIG_SEND_LOW  |  bit wise configuration of LNCV 30-45 0=switch, 1=sensor  |  0  |
+|  5  |  LNCV_ADR_CONFIG_SEND_HIGH  |   bit wise configuration of LNCV 46-47 0=switch, 1=sensor |  0  |
+|  6  |  LNCV_ADR_INVERT_RECEIVE  |  bit wise configuration of LNCV 20-29 0=normal, 1=inverted  |  0  |
+|  7  |  LNCV_ADR_INVERT_SEND_LOW  |  bit wise configuration of LNCV 30-45 0=normal, 1=inverted  |  0  |
+|  8  |  LNCV_ADR_INVERT_SEND_HIGH  |  bit wise configuration of LNCV 46-47 0=normal, 1=inverted  |  0  |
 |  9  |  LNCV_ADR_SEND_DELAY	  |  ms between loconet messages sent from ln2block  |  10  |
 |  10  |  LNCV_ADR_TIMER_ENTRY_TIME  |  time between entry detection being free and state "geräumt" in ms, minimum = 500 |  0 |
 |  11  |  LNCV_ADR_TIMER_EXIT_TIME |  same as 10 but for exit |  0  |
