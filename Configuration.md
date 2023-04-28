@@ -23,15 +23,15 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  1  |  LNCV_ADR_ARTIKEL_NUMMER  |  type of article to use in LNCV programming  |  1510  |
 |  2  |  LNCV_ADR_VERSION_NUMBER  |  Version of the software  |    |
 |  3  |  LNCV_ADR_CONFIGURATION  |  see below  |  8  |
-|  4  |  LNCV_ADR_SEND_STATE_OF_DEVICES	| send state at power on |  0  |
-|  5  |  LNCV_ADR_RESET	 | tbd |  0  |
-|  6  | LNCV_ADR_BLOCK_ON_OFF	 | tbd |  0  |
-|  7  | LNCV_ADR_SHOW_ZN_ON_DISPLAY	 | tbd |  0  |
+|  4  |  LNCV_ADR_SEND_STATE_OF_DEVICES	| send state at power on to all OUT devices |  0  |
+|  5  |  LNCV_ADR_RESET	 | Address for reset over LN |  0  |
+|  6  | LNCV_ADR_BLOCK_ON_OFF	 | Address to set Block on/off |  0  |
+|  7  | LNCV_ADR_SHOW_ZN_ON_DISPLAY	 | Address to select display info |  0  |
 |  8  | free	 |   |  0  |
-|  9  | LNCV_ADR_SEND_DELAY	 | tbd |  0  |
-|  10  | LNCV_ADR_TIMER_ENTRY_TIME	 | tbd |  0  |
-|  11 | LNCV_ADR_TIMER_EXIT_TIME	 | tbd |  0  |
-|  12 | LNCV_ADR_TIMER_CONTACT_TIME	 | tbd |  0  |
+|  9  | LNCV_ADR_SEND_DELAY	 | Send delay timer |  0  |
+|  10  | LNCV_ADR_TIMER_ENTRY_TIME	 |  Entry timer |  0  |
+|  11 | LNCV_ADR_TIMER_EXIT_TIME	 |  Exit timer |  0  |
+|  12 | LNCV_ADR_TIMER_CONTACT_TIME	 | Contact timer |  0  |
 |  13 | free  |  |  0  |
 |  14 | free  |  |  0  |
 |  15  |  LNCV_ADR_TRAIN_NO_ENABLE |  address of train number display with type TRACK (occupied with this number) |  0  |
@@ -76,8 +76,8 @@ Some names of messages refer to German type of signalling, for an explanation se
 |-------|---------------------|------------------|--------------|
 |   0   | KEY_INTERFACE       | DIN plug activated for key | 0 = off |
 |   1   | KEY_BOX_DIREKT     | Key is controlled by LN2Block self instead of station | 0 = off |
-|   2   | RICHTUNGSBLOCK      | Directional block setting (only for inbound side) | 0 = off |
-|   3   | FREE | free config bit | 0 |
+|   2   | RICHTUNGSBETRIEB      | Directional block setting (only for inbound side) | 0 = off |
+|   3   | CONTACT REMAINS ACTIVE | tbd | 0 |
 |   4   | FELDERBLOCK | Blocktype = Felderblock | 0 = off |
 |   5   | PRUEFSCHLEIFE OK    | do not check station state at boot | 0 = off|
 |   6   | ANRUECKMELDER_FROM_LN2BLOCK| The board controls the sound for BLOCK. If set, 3 messages on LNCV 47 will be sent. If not set, only 1 message will be sent| 1 = on|
@@ -88,5 +88,13 @@ Some names of messages refer to German type of signalling, for an explanation se
 |   11   | TIMER_EXIT_RETRIGGER	| Exit detection circuit retriggers clearing delay | 0 = off |
 |   12   | SPLIT_PERMIT_INDICATOR_MSG | split Erlaubnis abgegeben and Erlaubnis erhalten messages | 0 = off|
 |   13   | TRAIN_NUMBERS | enable train numbering over block | 0 = off |
-|  14-15   | FREE     | as yet unused | 0 = off|
+|  14  |  ESTWGJ mode  |  Act as a block interface for ESTWGJ | 0 = off |
+|  15   | FREE     | as yet unused | 0 = off|
 
+### General LNCV value interpretation 
+Every LNCV that can contain a DCC decoder address is composed the "Uhlenbrock" way:
+The address is positioned (in decimal) x 10. The first decimal place is to signal what type of decoder message is used to trigger the LNCV.  
+0 = Switch RED
+1 = Switch GREEN
+2 = Sensor LOW
+3 = Sensor HIGH 
