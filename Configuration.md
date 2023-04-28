@@ -21,22 +21,23 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  -----  |  -----  |  -----  |  -----  |
 |  0  |  LNCV_ADR_MODULE_ADRESS  |  address of this board, used for programming  |  0  |
 |  1  |  LNCV_ADR_ARTIKEL_NUMMER  |  type of article to use in LNCV programming  |  1510  |
-|  2  |  LNCV_ADR_CONFIGURATION  |  see below  |  8  |
-|  3  |  LNCV_ADR_CONFIG_RECEIVE  |  bit wise configuration of LNCV 20-29 0=switch, 1=sensor  |  12  |
-|  4  |  LNCV_ADR_CONFIG_SEND_LOW  |  bit wise configuration of LNCV 30-45 0=switch, 1=sensor  |  0  |
-|  5  |  LNCV_ADR_CONFIG_SEND_HIGH  |   bit wise configuration of LNCV 46-47 0=switch, 1=sensor |  0  |
-|  6  |  LNCV_ADR_INVERT_RECEIVE  |  bit wise configuration of LNCV 20-29 0=normal, 1=inverted  |  0  |
-|  7  |  LNCV_ADR_INVERT_SEND_LOW  |  bit wise configuration of LNCV 30-45 0=normal, 1=inverted  |  0  |
-|  8  |  LNCV_ADR_INVERT_SEND_HIGH  |  bit wise configuration of LNCV 46-47 0=normal, 1=inverted  |  0  |
-|  9  |  LNCV_ADR_SEND_DELAY	  |  ms between loconet messages sent from ln2block  |  10  |
-|  10  |  LNCV_ADR_TIMER_ENTRY_TIME  |  time between entry detection being free and state "geräumt" in ms, minimum = 500 |  0 |
-|  11  |  LNCV_ADR_TIMER_EXIT_TIME |  same as 10 but for exit |  0  |
-|  12  |  LNCV_ADR TIMER_CONTACT_TIME  |  time between occupied and free messages triggered by hardware input on board in ms  |  0  |
-| 13-15 | free | free | 0|
-|  16  |  LNCV_ADR_TRAIN_NO_ENABLE |  address of train number display with type TRACK (occupied with this number) |  0  |
-|  17  |  LNCV_ADR_TRAIN_NO_OFFER |  address of train number display with type OFFER (a train to be offered) |  0  |
-|  18  |  LNCV_ADR_TRAIN_NO_ANNUNCIATOR |  address of train number display with type (a train to be announced) |  0  |
-|  19  |  LNCV_ADR_TRAIN_NO_TRACK |  address of the train number display which shows the train actual on the track between two stations |  0  |
+|  2  |  LNCV_ADR_VERSION_NUMBER  |  Version of the software  |    |
+|  3  |  LNCV_ADR_CONFIGURATION  |  see below  |  8  |
+|  4  |  LNCV_ADR_SEND_STATE_OF_DEVICES	| send state at power on |  0  |
+|  5  |  LNCV_ADR_RESET	 | tbd |  0  |
+|  6  | LNCV_ADR_BLOCK_ON_OFF	 | tbd |  0  |
+|  7  | LNCV_ADR_SHOW_ZN_ON_DISPLAY	 | tbd |  0  |
+|  8  | LNCV_ADR_FREE_1	 | unused lncv |  0  |
+|  9  | LNCV_ADR_SEND_DELAY	 | tbd |  0  |
+|  10  | LNCV_ADR_TIMER_ENTRY_TIME	 | tbd |  0  |
+|  11 | LNCV_ADR_TIMER_EXIT_TIME	 | tbd |  0  |
+|  12 | LNCV_ADR_TIMER_CONTACT_TIME	 | tbd |  0  |
+|  13 | LNCV_FREE_2  | unused lncv |  0  |
+|  14 | LNCV_FREE_3  | unused lncv |  0  |
+|  15  |  LNCV_ADR_TRAIN_NO_ENABLE |  address of train number display with type TRACK (occupied with this number) |  0  |
+|  16  |  LNCV_ADR_TRAIN_NO_TRACK |  address of the train number display which shows the train actual on the track between two stations |  0  |  17  |  LNCV_ADR_TRAIN_NO_OFFER |  address of train number display with type OFFER (a train to be offered) |  0  |
+|  18  |  LNCV_ADR_TRAIN_NO_ANNUNCIATOR_LOCAL |  address of train number display with type (a train to be announced) |  0  |
+|  19  |  LNCV_ADR_TRAIN_NO_ANNUNCIATOR_REMOTE |  address of train number display with type (a train to be announced) |  0  |
 |  20  |  LNCV_ADR_EINFAHR_SIGNAL  |  entry signal LN address  |  0  |
 |  21  |  LNCV_ADR_AUSFAHR_SIGNAL  |  exit signal LN address  |  0  |
 |  22  |  LNCV_ADR_EINFAHR_KONTAKT  |  detection on entry (and on exit if single track)  |  0  |
@@ -69,7 +70,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  40  |  free  |   |  0  |
 |  50  |  block OFF  |  Internal storage to memorize if block is on or off  |  0  |
 
-### LNCV #2 settings
+### LNCV #3 settings (due to change)
 
 |  Bit  |   name              |explanation       |    default   |
 |-------|---------------------|------------------|--------------|
