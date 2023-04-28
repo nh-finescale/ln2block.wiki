@@ -27,13 +27,13 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  5  |  LNCV_ADR_RESET	 | tbd |  0  |
 |  6  | LNCV_ADR_BLOCK_ON_OFF	 | tbd |  0  |
 |  7  | LNCV_ADR_SHOW_ZN_ON_DISPLAY	 | tbd |  0  |
-|  8  | LNCV_ADR_FREE_1	 | unused lncv |  0  |
+|  8  | free	 |   |  0  |
 |  9  | LNCV_ADR_SEND_DELAY	 | tbd |  0  |
 |  10  | LNCV_ADR_TIMER_ENTRY_TIME	 | tbd |  0  |
 |  11 | LNCV_ADR_TIMER_EXIT_TIME	 | tbd |  0  |
 |  12 | LNCV_ADR_TIMER_CONTACT_TIME	 | tbd |  0  |
-|  13 | LNCV_FREE_2  | unused lncv |  0  |
-|  14 | LNCV_FREE_3  | unused lncv |  0  |
+|  13 | free  |  |  0  |
+|  14 | free  |  |  0  |
 |  15  |  LNCV_ADR_TRAIN_NO_ENABLE |  address of train number display with type TRACK (occupied with this number) |  0  |
 |  16  |  LNCV_ADR_TRAIN_NO_TRACK |  address of the train number display which shows the train actual on the track between two stations |  0  |  17  |  LNCV_ADR_TRAIN_NO_OFFER |  address of train number display with type OFFER (a train to be offered) |  0  |
 |  18  |  LNCV_ADR_TRAIN_NO_ANNUNCIATOR_LOCAL |  address of train number display with type (a train to be announced) |  0  |
