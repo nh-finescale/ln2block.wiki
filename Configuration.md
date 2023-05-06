@@ -16,7 +16,7 @@ The LNCV consist of three groups:
 A value of 0 for a LNCV means this message is not used and not sent onto Loconet
 
 ### General LNCV value interpretation 
-Every LNCV that can contain a DCC decoder address is composed the "Uhlenbrock" way:
+Every LNCV that can contain a DCC decoder address (#20-#47) is composed the "Uhlenbrock" way:
 The address is positioned (in decimal) x 10. The first decimal place is to signal what type of decoder message is used to trigger the LNCV.  
 0 = Switch RED
 1 = Switch GREEN
@@ -31,10 +31,10 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  1  |  LNCV_ADR_ARTIKEL_NUMMER  |  type of article to use in LNCV programming  |  1510  |
 |  2  |  LNCV_ADR_VERSION_NUMBER  |  Version of the software  |    |
 |  3  |  LNCV_ADR_CONFIGURATION  |  see below  |  8  |
-|  4  |  LNCV_ADR_SEND_STATE_OF_DEVICES	| send state at power on to all OUT devices |  0  |
-|  5  |  LNCV_ADR_RESET	 | Address for reset over LN |  0  |
-|  6  | LNCV_ADR_BLOCK_ON_OFF	 | Address to set Block on/off |  0  |
-|  7  | LNCV_ADR_SHOW_ZN_ON_DISPLAY	 | Address to select display info |  0  |
+|  4  |  LNCV_ADR_SEND_STATE_OF_DEVICES	| send state at power on to all OUT (#30-#47) devices (switch msg LOW or HIGH |  0  |
+|  5  |  LNCV_ADR_RESET	 | Address for reset of the board over LN (switch msg LOW or HIGH)|  0  |
+|  6  | LNCV_ADR_BLOCK_ON_OFF	 | Address to set board operation of Block on/off (switch msg)|  0 (off) |
+|  7  | LNCV_ADR_SHOW_ZN_ON_DISPLAY	 | Address to set ZN display info on/off (switch msg)|  0 (off) |
 |  8  | free	 |   |  0  |
 |  9  | LNCV_ADR_SEND_DELAY	 | Send delay timer |  0  |
 |  10  | LNCV_ADR_TIMER_ENTRY_TIME	 |  Entry timer |  0  |
@@ -42,7 +42,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  12 | LNCV_ADR_TIMER_CONTACT_TIME	 | Contact timer |  0  |
 |  13 | free  |  |  0  |
 |  14 | free  |  |  0  |
-|  15  |  LNCV_ADR_TRAIN_NO_ENABLE |  address of train number display with type TRACK (occupied with this number) |  0  |
+|  15  |  LNCV_ADR_TRAIN_NO_ENABLE |  enable train number operation with block (switch msg) |  0 (off) |
 |  16  |  LNCV_ADR_TRAIN_NO_TRACK |  address of the train number display which shows the train actual on the track between two stations |  0  |  17  |  LNCV_ADR_TRAIN_NO_OFFER |  address of train number display with type OFFER (a train to be offered) |  0  |
 |  18  |  LNCV_ADR_TRAIN_NO_ANNUNCIATOR_LOCAL |  address of train number display with type (a train to be announced) |  0  |
 |  19  |  LNCV_ADR_TRAIN_NO_ANNUNCIATOR_REMOTE |  address of train number display with type (a train to be announced) |  0  |
