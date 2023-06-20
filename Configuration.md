@@ -18,10 +18,10 @@ A value of 0 for a LNCV means this message is not used and not sent onto Loconet
 ### General LNCV value interpretation 
 Every LNCV that can contain a DCC decoder address (#20-#47) is composed the "Uhlenbrock" way:
 The address is positioned (in decimal) x 10. The first decimal place is to signal what type of decoder message is used to trigger the LNCV.  
-0 = Switch RED
-1 = Switch GREEN
-2 = Sensor LOW
-3 = Sensor HIGH 
+* 0 = Switch RED
+* 1 = Switch GREEN
+* 2 = Sensor LOW
+* 3 = Sensor HIGH 
 
 Some names of messages refer to German type of signalling, for an explanation see the links section
 
