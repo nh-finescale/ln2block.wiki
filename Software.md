@@ -5,7 +5,7 @@ Building the software for the board.
 ## Compile
 Compile options see: 
 
-'''
+˜˜˜
 
 #pragma once
 
@@ -48,4 +48,4 @@ Compile options see:
 #define USE_SIMPLE_DISPLAY_LIB
 
 #define PLATINE_VERSION			4
-''' 
+˜˜˜
