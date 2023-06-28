@@ -34,8 +34,7 @@ Compile options see:
      //#	6		Arduino Nano	 ATmega328P (16 Mhz)
      //#
      //############################################
-
-
+     
 //=============================================
 //
 // C O D E   S E L E C T I O N   D E F I N I T I O N S
