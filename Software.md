@@ -35,14 +35,15 @@ Compile options see:
      //#
      //############################################
      
-//=============================================
-//
-// C O D E   S E L E C T I O N   D E F I N I T I O N S
-//
-//============================================
+     //=============================================
+     //
+     // C O D E   S E L E C T I O N   D E F I N I T I O N S
+     //
+     //============================================
+     
+     #define DEBUGGING_PRINTOUT
+     #define USE_SIMPLE_DISPLAY_LIB
+     
+     #define PLATINE_VERSION			4
 
-#define DEBUGGING_PRINTOUT
-#define USE_SIMPLE_DISPLAY_LIB
 
-#define PLATINE_VERSION			4
-˜˜˜
