@@ -17,23 +17,23 @@ Compile options see:
      //#	  If defined, debug info and/or text is shown on an
      //#	  OLED display
      //#
-//#	- PLATINE_VERSION
-//#	  defines for which board version the software will be compiled.
-//#	  (differences in the I/O assignment)
-//#
-//#	- USE_SIMPLE_DISPLAY_LIB
-//#	  If defined, the simple display library is used, otherwise
-//#	  the U8x8lib is used.
-//#
-//#---------------------------------------------
-//#
-//#	PLATINE_VERSION	Board            Processor
-//#
-//#	1 bis 4		AVR ATmega328P	 ATmega328P (8 Mhz)
-//#
-//#	6		Arduino Nano	 ATmega328P (16 Mhz)
-//#
-//############################################
+     //#	- PLATINE_VERSION
+     //#	  defines for which board version the software will be compiled.
+     //#	  (differences in the I/O assignment)
+     //#
+     //#	- USE_SIMPLE_DISPLAY_LIB
+     //#	  If defined, the simple display library is used, otherwise
+     //#	  the U8x8lib is used.
+     //#
+     //#---------------------------------------------
+     //#
+     //#	PLATINE_VERSION	Board            Processor
+     //#
+     //#	1 bis 4		AVR ATmega328P	 ATmega328P (8 Mhz)
+     //#
+     //#	6		Arduino Nano	 ATmega328P (16 Mhz)
+     //#
+     //############################################
 
 
 //=============================================
