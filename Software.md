@@ -5,19 +5,18 @@ Building the software for the board.
 ## Compile
 Compile options see: 
 
-˜˜˜
 
-#pragma once
-
-//################################################
-//#
-//#		compile_options.h
-//#
-//#	This file contains compile options:
-//#	- DEBUGGING_PRINTOUT
-//#	  If defined, debug info and/or text is shown on an
-//#	  OLED display
-//#
+     #pragma once
+     
+     //################################################
+     //#
+     //#		compile_options.h
+     //#
+     //#	This file contains compile options:
+     //#	- DEBUGGING_PRINTOUT
+     //#	  If defined, debug info and/or text is shown on an
+     //#	  OLED display
+     //#
 //#	- PLATINE_VERSION
 //#	  defines for which board version the software will be compiled.
 //#	  (differences in the I/O assignment)
