@@ -28,8 +28,8 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  LNCV  |  Name of LNCV  |  Information, meaning when active  |  default  |
 |  -----  |  -----  |  -----  |  -----  |
 |  0  |  LNCV_ADR_MODULE_ADRESS  |  address of this board, used for programming  |  0  |
-|  1  |  LNCV_ADR_ARTIKEL_NUMMER  |  type of article to use in LNCV programming  |  1510  |
-|  2  |  LNCV_ADR_VERSION_NUMBER  |  Version of the software  |    |
+|  1  |  LNCV_ADR_ARTIKEL_NUMMER  |  type of article to use in LNCV programming (read only)  |  1510  |
+|  2  |  LNCV_ADR_VERSION_NUMBER  |  Version of the software (read only) |    |
 |  3  |  LNCV_ADR_CONFIGURATION  |  see below  |  8  |
 |  4  |  LNCV_ADR_SEND_STATE_OF_DEVICES	| send state at power on to all OUT (#30-#47) devices (switch msg LOW or HIGH |  0  |
 |  5  |  LNCV_ADR_RESET	 | Address for reset of the board over LN (switch msg LOW or HIGH)|  0  |
