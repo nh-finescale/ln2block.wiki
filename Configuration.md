@@ -43,7 +43,8 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  13 | free  |  |  0  |
 |  14 | free  |  |  0  |
 |  15  |  LNCV_ADR_TRAIN_NO_ENABLE |  enable train number operation with block (switch msg) |  0 (off) |
-|  16  |  LNCV_ADR_TRAIN_NO_TRACK |  address of the train number display which shows the train actual on the track between two stations |  0  |  17  |  LNCV_ADR_TRAIN_NO_OFFER |  address of train number display with type OFFER (a train to be offered) |  0  |
+|  16  |  LNCV_ADR_TRAIN_NO_TRACK |  address of the train number display which shows the train actual on the track between two stations |  0  |
+|  17  |  LNCV_ADR_TRAIN_NO_OFFER |  address of train number display with type OFFER (a train to be offered) |  0  |
 |  18  |  LNCV_ADR_TRAIN_NO_ANNUNCIATOR_LOCAL |  address of train number display with type (a train to be announced) |  0  |
 |  19  |  LNCV_ADR_TRAIN_NO_ANNUNCIATOR_REMOTE |  address of train number display with type (a train to be announced) |  0  |
 |  20  |  LNCV_ADR_EINFAHR_SIGNAL  |  entry signal LN address  |  0  |
@@ -71,12 +72,12 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  42  |  LNCV_ADR_MELDER_GERAEUMT  |  Lamp GERAEUMT on  |  0  |
 |  43  |  LNCV_ADR_MELDER_GERAEUMT_BLINKEN  |  Lamp GERAEUMT blinking  |  0  |
 |  44  |  LNCV_ADR_UEBERTRAGUNGSSTOERUNG  |  No connection with other side of block |  0  |
-|  45  |  LNCV_ADR_MELDER_ERLAUBNIS_ERHALTEN  |  Lamp ERLAUBNIS_ERHALTEN blinking  |  0  |
-|  46  |  LNCV_ADR_MELDER_ERLAUBNIS_ABGEGEBEN  |  Lamp ERLAUBNIS_ABGEGEBEN blinking  |  0  |
+|  45  |  LNCV_ADR_MELDER_ERLAUBNIS_ERHALTEN  |  Lamp ERLAUBNIS_ERHALTEN  |  0  |
+|  46  |  LNCV_ADR_MELDER_ERLAUBNIS_ABGEGEBEN  |  Lamp ERLAUBNIS_ABGEGEBEN  |  0  |
 |  47  |  LNCV_ADR_HUPE  |  Trigger to ring a (Block) sound to alert  |  0  |
 |  48  |  free  |   |  0  |
 |  40  |  free  |   |  0  |
-|  50  |  block OFF  |  Internal storage to memorize if block is on or off  |  0  |
+|  50  |  block OFF  |  Internal storage to memorize if block is on or off, sending train numbers is on or off and display train numbers is on or off  |  0  |
 
 ### LNCV #3 settings (due to change)
 
@@ -85,7 +86,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |   0   | KEY_INTERFACE       | DIN plug activated for key | 0 = off |
 |   1   | KEY_BOX_DIREKT     | Key is controlled by LN2Block self instead of station | 0 = off |
 |   2   | RICHTUNGSBETRIEB      | Directional block setting (only for inbound side) | 0 = off |
-|   3   | CONTACT REMAINS ACTIVE | tbd | 0 |
+|   3   | CONTACT REMAINS ACTIVE | (see explanation below) | 0 |
 |   4   | FELDERBLOCK | Blocktype = Felderblock | 0 = off |
 |   5   | PRUEFSCHLEIFE OK    | do not check station state at boot | 0 = off|
 |   6   | ANRUECKMELDER_FROM_LN2BLOCK| The board controls the sound for BLOCK. If set, 3 messages on LNCV 47 will be sent. If not set, only 1 message will be sent| 1 = on|
@@ -99,4 +100,12 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  14  |  ESTWGJ mode  |  Act as a block interface for ESTWGJ | 0 = off |
 |  15   | FREE     | as yet unused | 0 = off|
 
+### Contact Remains Active
 
+The normal procedure when a train reaches a station is:
+* Entry signal is GREEN
+* The train triggers the entry detection
+* Entry signal is switched to RED
+* Station manager send "Rückblock" message
+In the case that the entry detection is far behind the entry signal it is possible that the station manager switches the entry signal to RED before the train triggers the entry detection. But by switching the entry signal back to RED before the train tirggers the entry detection the entry detection is deactivated in the block logic. So you get a hang up of the block logic. To prevent this deactivating of the entry detection you can set the bit "Contact Remains Active" in the configuration.<br>
+I hope this explanation is understandable.
