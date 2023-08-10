@@ -76,7 +76,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  46  |  LNCV_ADR_MELDER_ERLAUBNIS_ABGEGEBEN  |  Lamp ERLAUBNIS_ABGEGEBEN  |  0  |
 |  47  |  LNCV_ADR_HUPE  |  Trigger to ring a (Block) sound to alert  |  0  |
 |  48  |  free  |   |  0  |
-|  40  |  free  |   |  0  |
+|  49  |  free  |   |  0  |
 |  50  |  block OFF  |  Internal storage to memorize if block is on or off, sending train numbers is on or off and display train numbers is on or off  |  0  |
 
 ### LNCV #3 settings (due to change)
@@ -107,5 +107,6 @@ The normal procedure when a train reaches a station is:
 * The train triggers the entry detection
 * Entry signal is switched to RED
 * Station manager send "Rückblock" message
+
 In the case that the entry detection is far behind the entry signal it is possible that the station manager switches the entry signal to RED before the train triggers the entry detection. But by switching the entry signal back to RED before the train tirggers the entry detection the entry detection is deactivated in the block logic. So you get a hang up of the block logic. To prevent this deactivating of the entry detection you can set the bit "Contact Remains Active" in the configuration.<br>
 I hope this explanation is understandable.
