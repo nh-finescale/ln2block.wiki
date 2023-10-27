@@ -26,7 +26,7 @@ The address is positioned (in decimal) x 10. The first decimal place is to signa
 Some names of messages refer to German type of signalling, for an explanation see the links section
 
 |  LNCV  |  Name of LNCV  |  Information, meaning when active  |  default  |
-|  -----  |  -----  |  -----  |  -----  |
+|  :-----:  |  -----  |  -----  |  :-----: |
 |  0  |  LNCV_ADR_MODULE_ADRESS  |  address of this board, used for programming  |  0  |
 |  1  |  LNCV_ADR_ARTIKEL_NUMMER  |  type of article to use in LNCV programming (read only)  |  1510  |
 |  2  |  LNCV_ADR_VERSION_NUMBER  |  Version of the software (read only) |    |
@@ -82,7 +82,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 ### LNCV #3 settings (due to change)
 
 |  Bit  |   name              |explanation       |    default   |
-|-------|---------------------|------------------|--------------|
+|:-------:|---------------------|------------------|:-------:|
 |   0   | KEY_INTERFACE       | DIN plug activated for key | 0 = off |
 |   1   | KEY_BOX_DIREKT     | Key is controlled by LN2Block self instead of station | 0 = off |
 |   2   | RICHTUNGSBETRIEB      | Directional block setting (only for inbound side) | 0 = off |
