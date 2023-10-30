@@ -88,7 +88,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |   2   | RICHTUNGSBETRIEB      | Directional block setting (only for inbound side) | 0 = off |
 |   3   | CONTACT REMAINS ACTIVE | (see explanation below) | 0 |
 |   4   | FELDERBLOCK | Blocktype = Felderblock | 0 = off |
-|   5   | PRUEFSCHLEIFE OK    | do not check station state at boot | 0 = off|
+|   5   | PRUEFSCHLEIFE OK    | do not check station state at boot. Set this if your station logic does not respond to signal state requests | 0 = off|
 |   6   | ANRUECKMELDER_FROM_LN2BLOCK| The board controls the sound for BLOCK. If set, 3 messages on LNCV 47 will be sent. If not set, only 1 message will be sent| 1 = on|
 |   7   | CONTACT_INTERN      | LN2Block internal pins "contact" are used for track detection | 0 = off|
 |   8   | DISPLAY_FLIP     | flips OLED display 180 degrees if needed | 0 = off|
