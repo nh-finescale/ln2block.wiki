@@ -79,7 +79,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  49  |  free  |   |  0  |
 |  50  |  block OFF  |  Internal storage to memorize if block is on or off, sending train numbers is on or off and display train numbers is on or off  |  0  |
 
-### LNCV #3 settings (due to change)
+### LNCV #3 settings (subject to change)
 
 |  Bit  |   name              |explanation       |    default   |
 |:-------:|---------------------|------------------|:-------:|
@@ -87,8 +87,8 @@ Some names of messages refer to German type of signalling, for an explanation se
 |   1   | KEY_BOX_DIREKT     | Key is controlled by LN2Block self instead of station | 0 = off |
 |   2   | RICHTUNGSBETRIEB      | Directional block setting (only for inbound side) | 0 = off |
 |   3   | CONTACT REMAINS ACTIVE | (see explanation below) | 0 |
-|   4   | FELDERBLOCK | Blocktype = Felderblock | 0 = off |
-|   5   | PRUEFSCHLEIFE OK    | do not check station state at boot. Set this if your station logic does not respond to signal state requests | 0 = off|
+|   4   | FELDERBLOCK | 1 = Blocktype = Felderblock | 0 = off |
+|   5   | PRUEFSCHLEIFE OK | do not check station state at boot. Set this if your station logic does not respond to signal state requests | 0 = check|
 |   6   | ANRUECKMELDER_FROM_LN2BLOCK| The board controls the sound for BLOCK. If set, 3 messages on LNCV 47 will be sent. If not set, only 1 message will be sent| 1 = on|
 |   7   | CONTACT_INTERN      | LN2Block internal pins "contact" are used for track detection | 0 = off|
 |   8   | DISPLAY_FLIP     | flips OLED display 180 degrees if needed | 0 = off|
@@ -110,3 +110,9 @@ The normal procedure when a train reaches a station is:
 
 In the case that the entry detection is far behind the entry signal it is possible that the station manager switches the entry signal to RED before the train triggers the entry detection. But by switching the entry signal back to RED before the train tirggers the entry detection the entry detection is deactivated in the block logic. So you get a hang up of the block logic. To prevent this deactivating of the entry detection you can set the bit "Contact Remains Active" in the configuration.<br>
 I hope this explanation is understandable.
+
+
+### Pruefschleife OK
+The ln2block starts to communicate after receiving an answer from E-Sig and A-Sig.
+You can avoid this asking by setting the config bit. Then the box always assumes that it is connected to a Stellpult
+and directly starts to communicate. In this case the box will not wait for a message from E-Sig and A-Sig.
