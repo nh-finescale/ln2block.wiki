@@ -2,6 +2,10 @@ Building the software for the board.
 
 ## Download
 
+[LN2Block software](https://github.com/nh-finescale/ln2block/tree/main/src/Loconet2Block) 
+
+[Loconet Library](https://github.com/mrrwa/LocoNet)
+
 [Simple Oled Library](https://github.com/Bahn-Papa/simple_oled_sh1106)
 
 ## Compile
