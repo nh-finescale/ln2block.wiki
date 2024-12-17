@@ -7,9 +7,9 @@ The board has a number of pins that can be set bij bridging the two pins. Those 
 * OFF (J4): disables the Key Contact 
 
 In V6 boards there are 3 config contacts, that are configurable. As of now the software recognizes:
-Pin 1. KEY Interface enabled. Externally available alternative to the J4
-Pin 2. KEY interface controlled buh board, not Loconet messages (see LNCV 3 bit 1 (this overrides the LNCV setting))
-Pin 3. Richtungsbetrieb. If set, directionall traffic is set (ONLY for incoming box)
+* Pin 1. KEY Interface enabled. Externally available alternative to the J4
+* Pin 2. KEY interface controlled buh board, not Loconet messages (see LNCV 3 bit 1 (this overrides the LNCV setting))
+* Pin 3. Richtungsbetrieb. If set, directionall traffic is set (ONLY for incoming box)
 
 
 
