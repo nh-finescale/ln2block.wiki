@@ -1,3 +1,20 @@
+## Hardware configuration
+
+The board has a number of pins that can be set bij bridging the two pins. Those are:
+* VIN_RS: Board is powered by Railsync on Loconet. Default configuration = ON
+* 5V_SMF: If the board is internal to a SMF switchboard, it can take its power from the 5V line on the 6pin block next to the loconet connectors. Default = OFF, only for special cases
+* Contact_EXT: hardware contact for a track detection, controlled by LNCV 3, bit 7
+* OFF (J4): disables the Key Contact 
+
+In V6 boards there are 3 config contacts, that are configurable. As of now the software recognizes:
+Pin 1. KEY Interface enabled. Externally available alternative to the J4
+Pin 2. KEY interface controlled buh board, not Loconet messages (see LNCV 3 bit 1 (this overrides the LNCV setting))
+Pin 3. Richtungsbetrieb. If set, directionall traffic is set (ONLY for incoming box)
+
+
+
+
+## Software configuration
 The LN2Block board is configured through LNCV protocol supported by Uhlenbrock and JMRI software.
 
 The values in scope are described at [fremo-block](http://fremo-block.sourceforge.net/Loconet2Block/config.html) as SV messages, not LNCV. For practical purposes this is implemented as LNCV as programming a SMF switch board also requires LNCV programming.
