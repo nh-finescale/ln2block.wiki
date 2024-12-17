@@ -2,6 +2,8 @@ Building the software for the board.
 
 ## Download
 
+[Simple Oled Library](https://github.com/Bahn-Papa/simple_oled_sh1106)
+
 ## Compile
 Compile options see: 
 
