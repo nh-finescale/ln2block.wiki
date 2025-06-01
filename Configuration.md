@@ -101,7 +101,7 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  Bit  |   name              |explanation       |    default   |
 |:-------:|---------------------|------------------|:-------:|
 |   0   | KEY_INTERFACE       | DIN plug activated for key | 0 = off |
-|   1   | KEY_BOX_DIREKT     | Key is controlled by LN2Block self instead of station | 0 = off |
+|   1   | KEY_BOX_DIREKT     | Key is controlled by LN2Block self (by LNCV32-34) instead of station (by address in LNCV29) | 0 = off (=station) |
 |   2   | RICHTUNGSBETRIEB      | Directional block setting (only for inbound side) | 0 = off |
 |   3   | CONTACT REMAINS ACTIVE | (see explanation below) | 0 |
 |   4   | FELDERBLOCK | 1 = Blocktype = Felderblock | 0 = off |
@@ -116,6 +116,57 @@ Some names of messages refer to German type of signalling, for an explanation se
 |   13   | TRAIN_NUMBERS | enable train numbering over block | 0 = off |
 |  14  |  ESTWGJ mode  |  Act as a block interface for ESTWGJ | 0 = off |
 |  15   | FREE     | as yet unused | 0 = off|
+
+### Key operations
+
+Since V4 of the board, a 5 Pin DIN plug is present, that can be used to use a (Fremo) standard 'lock/key'. Pin out for this connector is show here <todo>. A key locks a switch, a derail, or a whole Awanst (Ausweichanschlussstelle). By releasing this key, the block will be not available for other train operations, until the key is locked again. A key can only be unlocked if certain block conditions are met. As a minimum the station should have the Blockerlaubnis, the block should be unoccupied and all signals are at a stop indication.
+
+The use of a key is defined by 2 bits in LNCV 3 of the Ln2Block software:
+ 
+LNCV 3 / Bit 0, KEY_INTERFACE:
+If this bit is set, a key box is considered.
+This bit essentially enables or disables the handling of a key box.
+
+LNCV 3 / Bit 1, KEY_BOX_DIRECT:
+If this bit is set, the "block box" decides independently based on the internal states whether the key removal button is enabled or disabled. (LED in the key box is lit or off)
+In this case, LNCV 29 is ignored.
+If the bit is cleared, the release is issued by the dispatcher (message via LNCV 29, see below).
+
+**Release by the station**
+When LNCV3,Bit 1 = 0 then the station controls the release of the key on the DIN plug. Of course, all conditions in the block should be met before the key can be released.
+A Dr S2 switchboard (or any variant later) has a switch (Schlüsselfreigabetaste) to release the key controlled by the LN2Block. It also has two status lamps (a Schlüsselfreigabemelder and Schlüsselüberwachungsmelder) to display its state.
+<img width="218" alt="Schlusselfreigabetastefeld" src="https://github.com/user-attachments/assets/aa01f773-c6af-43c1-a28e-5423815013ed" />
+LNCV 29 has the address of a switch (Schlüsselfreigabetaste) that controls the key (when LNCV3, Bit 1 = 0).
+
+These three items correspond to the following LNCV addresses:
+LNCV29 = Schlüsselfreigabetaste
+LNCVxx = Schlüsselfreigabemelder
+LNCVxx = Schlüsselüberwachungsmelder
+
+**Release by LN2Block**
+When LNCV3,Bit 1 = 1 then the LN2Block completely controls the release of the key on the DIN plug. Of course, all conditions in the block should be met before the key can be released. This is a possibility to connect the 'standard' stand alone key/control combinations in Fremo
+
+**Conditions for key release**
+LNCV 30 signals exactly what the description says: Exit possible.
+That is, if LNCV 30 is "free," then an exit signal may be set to "DRIVE."
+If LNCV 30 is "occupied," it is prohibited to set an exit signal to "DRIVE."
+
+LNCV 31 signals a "forced stop."
+That is, if LNCV 31 is "occupied," then all exit signals must be immediately set to "STOP."
+
+LNCV 32 signals the status of the permit release lock.
+If LNCV 32 is "free," the permit can be changed; if it is "occupied," it cannot.
+Normally, LNCV 32 only changes to "occupied" when the key has been removed (released).
+
+LNCV 34 signals whether the button in the key box can or may be released.
+There are now two handling options here.
+Release via the block box or release via LNCV 29.
+
+If the KEY_BOX_DIRECT configuration bit is set, then simultaneously with LNCV 34 "free,"
+the button in the key box is released, and the LED in the key box lights up.
+
+If LNCV 34 changes back to "occupied," the button in the key box simultaneously loses its release,
+and the LED in the key box goes out.
 
 ### Contact Remains Active
 
