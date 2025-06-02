@@ -1,4 +1,4 @@
-ln2block started as a way to send block messages to and from a SMF switch board between block enabled station. From those versions (1 and 2) it has evolved into a board that contains the entire [fremo-block](http://fremo-block.sourceforge.net/) logic stack and support a number of different switch panels
+ln2block started as a way to send block messages to and from a [SMF](https://smf-modelle.de) switch board between block enabled station. From those versions (1 and 2) it has evolved into a board that contains the entire [fremo-block](http://fremo-block.sourceforge.net/) logic stack and support a number of different switch panels
 
 ## Overview
 
