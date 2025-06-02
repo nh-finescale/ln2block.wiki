@@ -1,6 +1,5 @@
 * [wiki home](https://github.com/nh-finescale/ln2block/wiki)
 * [hardware](https://github.com/nh-finescale/ln2block/wiki/Hardware)
-* [Felderblock](https://github.com/nh-finescale/ln2block/wiki/Felderblock)
 * [software](https://github.com/nh-finescale/ln2block/wiki/Software)
 * [Manuals](https://github.com/nh-finescale/ln2block/wiki/Manuals)
 * [Train Numbers](https://github.com/nh-finescale/ln2block/wiki/Train-Numbers)
