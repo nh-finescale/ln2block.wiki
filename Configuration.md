@@ -128,9 +128,9 @@ If this bit is set, a key box is considered.
 This bit essentially enables or disables the handling of a key box.
 
 LNCV 3 / Bit 1, KEY_BOX_DIRECT:
-If this bit is set, the "block box" decides independently based on the internal states whether the key removal button is enabled or disabled. (LED in the key box is lit or off)
+If this bit is set, the ln2block software decides independently based on the internal states whether the key removal on the DIN plug is enabled or disabled. (LED in the key box is lit or off)
 In this case, LNCV 29 is ignored.
-If the bit is cleared, the release is issued by the dispatcher (message via LNCV 29, see below).
+If the bit is cleared, the release is issued by the control panel (message via LNCV 29, see below). This option does not check other conditions, the panel should have checks to avoid triggering an unwanted situation.
 
 **Release by the station**
 When LNCV3,Bit 1 = 0 then the station controls the release of the key on the DIN plug. Of course, all conditions in the block should be met before the key can be released.
@@ -154,7 +154,7 @@ If LNCV 30 is "occupied," it is prohibited to set an exit signal to "DRIVE."
 LNCV 31 signals a "forced stop."
 That is, if LNCV 31 is "occupied," then all exit signals must be immediately set to "STOP."
 
-LNCV 32 signals the status of the permit release lock.
+LNCV 32 signals the status of the permit release lock (Erlaubniswechselsperre).
 If LNCV 32 is "free," the permit can be changed; if it is "occupied," it cannot.
 Normally, LNCV 32 only changes to "occupied" when the key has been removed (released).
 
