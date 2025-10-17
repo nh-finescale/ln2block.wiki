@@ -94,7 +94,8 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  47  |  LNCV_ADR_HUPE_ERLAUBNIS  |  Trigger to ring a (Block) sound to alert when Erlaubnis changed |  0  |
 |  48  |  LNCV_ADR_HUPE_VORBLOCK  | Trigger to ring a (Block) sound to alert when Vorblock is received |  0  |
 |  49  |  LNCV_ADR_HUPE_RUECKBLOCK  | Trigger to ring a (Block) sound to alert when Rueckblock is received |  0  |
-|  50  |  block OFF  |  Internal storage to memorize if block is on or off, sending train numbers is on or off and display train numbers is on or off  |  0  |
+| 50-59 | free | 0 |
+|  60  |  block OFF  |  Internal storage to memorize if block is on or off, sending train numbers is on or off and display train numbers is on or off  |  0  |
 
 ### LNCV #3 settings (subject to change)
 
