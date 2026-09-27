@@ -39,7 +39,7 @@ Compile options see:
      //#
      //#		5 bis 6	Arduino Nano	   ATmega328P (16 Mhz)
      //#
-     //#		7		Arduino Leonardo	ATmega32U4 (16 Mhz)
+     //#		7		See the current source for board-specific mapping
      //#
      //############################################
      

@@ -55,6 +55,7 @@ If the direction is 'red' then the sending is disabled.
 First ln2block checks if the address of the display message is one of the configured addresses for train number displays.
 If so, the message will be stored and the address will be replaced by a code to indicate the type of the display (track, offer or announce).
 Then the modified display message will be put as payload into the broadcast message and the broadcast message will be sent over the block line.<br>
+An address of 0 is handled as an all-fields train-number message and forwarded as such; it does not need a display address configured in an LNCV.
 On the other end of the block a ln2block-system detects the broadcast message and checks if the payload is a display message.
 If so, the display message will be stored and the indication code will be replaced by the related display address (track, offer or announce).
 Then the display message will be send to the loconet.<br>
