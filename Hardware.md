@@ -4,7 +4,7 @@ ln2block started as a way to send block messages to and from a [SMF](https://smf
 
 |  Board  |  Image  | Main feature | link to board | AT Mega8 | Arduino Nano |ISP*|USB*|SMD|THT|I2C|DIN|
 |  -----  |  ----   |  ----  |  --   |  --  |  --  |  --  |  --  |  --  |  --  |  --  | --  |
-|  V6 |  ![V6](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v6-400px.jpg)  | newest version  |  [v6](https://github.com/nh-finescale/ln2block/tree/main/hw/ln2block/v6)  | | X | | X |  |  X | X | X |
+|  V6 |  ![V6](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v6-400px.jpg)  | newest documented PCB  |  [v6](https://github.com/nh-finescale/ln2block/tree/main/hw/ln2block/v6)  | | X | | X |  |  X | X | X |
 |  V5 |  ![V5](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v5-400px.jpg)  | USB programmable |  [v5](https://github.com/nh-finescale/ln2block/tree/main/hw/ln2block/v5)  | | X | | X |  |  X | X | X |
 |  V4 |  ![V4](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v4-400px.jpg)  | last SMD, ISP programming |  [v4](https://sourceforge.net/p/fremo-block/svn/HEAD/tree/Hardware/LN2Block/) |  X |  | X |  | X |   | X | X |
 |  V3 |  ![V3](https://raw.githubusercontent.com/nh-finescale/ln2block/main/documentation/img/400px/v3-400px.jpg)  | no DIN |  [v3](https://sourceforge.net/p/fremo-block/svn/HEAD/tree/Hardware/LN2Block/)   | X | | X |  | X |   | X |  |
@@ -36,6 +36,9 @@ For V6 the board has been redesigned (again) to be able to fit in the Strapubox 
 ![V6 hardware](https://github.com/nh-finescale/ln2block/blob/main/documentation/img/ln2bv6s.jpg)
 
 [Reichelt parts list](https://www.reichelt.de/my/1992238)
+
+### V7 firmware target
+The current software also supports `PLATINE_VERSION 7`, targeting an Arduino Leonardo with an ATmega32U4 at 16MHz. The V7 firmware mapping supports a second, separately handled track contact for exit detection. The V7 PCB design, pinout, and assembly information are not documented on this page yet; do not use the V5/V6 hardware descriptions as a substitute for those details.
 
 ## Older Versions
 

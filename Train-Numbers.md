@@ -34,14 +34,14 @@ you will find the broadcast message type. With this message type you can send an
 So for the train numbers the payload of the broadcast message is just the train number message.
 
 ### Requirement: Configurable ###
-There is a 'general enable' bit (TRAIN_NUMBERS) to enable the sending of train numbers over the block line.<br>
-(see: Configuration / LNCV #2 settings)<br>
-For each display type there is one LNCV to hold the address of the display.<br>
-* LNCV 16: LNCV_ADR_TRAIN_NO_ENABLE for Track
-* LNCV 17: LNCV_ADR_TRAIN_NO_OFFER for an Offer (Hand over)
-* LNCV 18: LNCV_ADR_TRAIN_NO_ANNUNCIATOR for an Announcement
+There is a general enable bit (`TRAIN_NUMBERS`, bit 13 of LNCV 3) to enable train-number handling over the block line.<br>
+For each display type there is an LNCV to hold the display address:<br>
+* LNCV 16: `LNCV_ADR_TRAIN_NO_TRACK`, for the track display
+* LNCV 17: `LNCV_ADR_TRAIN_NO_OFFER`, for an offer (hand over)
+* LNCV 18: `LNCV_ADR_TRAIN_NO_ANNUNCIATOR_LOCAL`, for the local announcement display
+* LNCV 19: `LNCV_ADR_TRAIN_NO_ANNUNCIATOR_REMOTE`, for the remote announcement display
 (see: Configuration / LNCV configuration values)<br>
-There is a LNCV to hold the address for the switch message to enable/disable the sending of train numbers during runtime.
+LNCV 15 holds the switch-message address used to enable or disable train-number handling during runtime: green enables it and red disables it. The enable state is stored by the firmware.
 
 ### Requirement: no additional configuration between two FREMO meetings ###
 Since ln2block only knows the addresses of its own displays, there is no need to configure between two FREMO meetings.<br>

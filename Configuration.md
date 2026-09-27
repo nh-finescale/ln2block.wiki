@@ -28,12 +28,12 @@ This sheet also contains a HEX explanation to translate HEX values shown on the 
 The LNCV consist of three groups:
 * 0 to 19: configuration
 * 20 - 29: addresses of messages sent **to** ln2block
-* 30 - 47: addresses of messages sent **from** ln2block
+* 30 - 50: addresses of messages sent **from** ln2block
 
 A value of 0 for a LNCV means this message is not used and not sent onto Loconet
 
 ### General LNCV value interpretation 
-Every LNCV that can contain a DCC decoder address (#20-#47) is composed the "Erbert" way:
+Every LNCV that can contain a DCC decoder address (#20-#50) is composed the "Erbert" way:
 The address is positioned (in decimal) x 10. The first decimal place is to signal what type of decoder message is used to trigger the LNCV.  
 * 0 = Switch RED
 * 1 = Switch GREEN
@@ -46,9 +46,9 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  :-----:  |  -----  |  -----  |  :-----: |
 |  0  |  LNCV_ADR_MODULE_ADRESS  |  address of this board, used for programming  |  0  |
 |  1  |  LNCV_ADR_ARTIKEL_NUMMER  |  type of article to use in LNCV programming (read only)  |  1510  |
-|  2  |  LNCV_ADR_VERSION_NUMBER  |  Version of the software (read only) |    |
+|  2  |  LNCV_ADR_VERSION_NUMBER  |  Version of the software (read only; current V7 build reports 7361) |    |
 |  3  |  LNCV_ADR_CONFIGURATION  |  see below  |  8  |
-|  4  |  LNCV_ADR_SEND_STATE_OF_DEVICES	| send state at power on to all OUT (#30-#47) devices (switch msg LOW or HIGH |  0  |
+|  4  |  LNCV_ADR_SEND_STATE_OF_DEVICES	| send state at power on to all OUT (#30-#50) devices (switch msg LOW or HIGH) |  0  |
 |  5  |  LNCV_ADR_RESET	 | Address for reset of the board over LN (switch msg LOW or HIGH)|  0  |
 |  6  | LNCV_ADR_BLOCK_ON_OFF	 | Address to set board operation of Block on/off (switch msg)|  0 (off) |
 |  7  | LNCV_ADR_SHOW_ZN_ON_DISPLAY	 | Address to set ZN display info on/off (switch msg)|  0 (off) |
@@ -94,8 +94,11 @@ Some names of messages refer to German type of signalling, for an explanation se
 |  47  |  LNCV_ADR_HUPE_ERLAUBNIS  |  Trigger to ring a (Block) sound to alert when Erlaubnis changed |  0  |
 |  48  |  LNCV_ADR_HUPE_VORBLOCK  | Trigger to ring a (Block) sound to alert when Vorblock is received |  0  |
 |  49  |  LNCV_ADR_HUPE_RUECKBLOCK  | Trigger to ring a (Block) sound to alert when Rueckblock is received |  0  |
-| 50-59 | free | 0 |
+|  50  |  LNCV_ADR_DISTANT_SIGNAL  | Loconet output address for the distant-signal indication received over the block line |  0  |
+| 51-59 | free |  | 0 |
 |  60  |  block OFF  |  Internal storage to memorize if block is on or off, sending train numbers is on or off and display train numbers is on or off  |  0  |
+
+LNCV 50 is used on the receiving LN2Block to drive a configured Loconet output from the signal state sent by the neighboring block. The firmware currently sends and handles this as a binary STOP/GO indication; it does not reproduce individual speed or special signal aspects.
 
 ### LNCV #3 settings (subject to change)
 
@@ -117,6 +120,8 @@ Some names of messages refer to German type of signalling, for an explanation se
 |   13   | TRAIN_NUMBERS | enable train numbering over block | 0 = off |
 |  14  |  ESTWGJ mode  |  Act as a block interface for ESTWGJ | 0 = off |
 |  15   | FREE     | as yet unused | 0 = off|
+
+When `CONTACT_INTERN` (bit 7) is enabled on a V7 target, entry and exit track contacts are handled separately. Configure their Loconet addresses with LNCV 22 and 23 respectively. Both contacts use the contact timer in LNCV 12 when clearing an occupied state.
 
 ### Key operations
 

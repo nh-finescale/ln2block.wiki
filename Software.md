@@ -33,11 +33,13 @@ Compile options see:
      //#
      //#---------------------------------------------
      //#
-     //#	PLATINE_VERSION	Board            Processor
+     //#		PLATINE_VERSION	Board              Processor
      //#
-     //#	1 bis 4		AVR ATmega328P	 ATmega328P (8 Mhz)
+     //#		1 bis 4		AVR ATmega328P	  ATmega328P (8 Mhz)
      //#
-     //#	6		Arduino Nano	 ATmega328P (16 Mhz)
+     //#		5 bis 6	Arduino Nano	   ATmega328P (16 Mhz)
+     //#
+     //#		7		Arduino Leonardo	ATmega32U4 (16 Mhz)
      //#
      //############################################
      
@@ -50,6 +52,6 @@ Compile options see:
      #define DEBUGGING_PRINTOUT
      #define USE_SIMPLE_DISPLAY_LIB
      
-     #define PLATINE_VERSION			4
+     #define PLATINE_VERSION			7
 
 
